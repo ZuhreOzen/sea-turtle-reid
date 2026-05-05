@@ -1,0 +1,32 @@
+# Python & PyCache (Önbellek Dosyaları)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model Weights & AI Gallery (Ağır Ağırlıklar ve Veritabanı)
+checkpoints/
+models/
+*.pth
+*.pt
+gallery.pt
+
+# Datasets (Ağır Veri Klasörleri - İçindeki resimlerle birlikte engellenir)
+turtles-data(heads)/
+cropped_heads/
+presentation_set_cropped/
+presentation_set_originals/
+
+# Logs & Metrics (Sürekli değişen loglar)
+history.csv
+*.log
+
+# Virtual Environments (Sanal Ortamlar)
+venv/
+env/
+.env
+
+# Editör ve İşletim Sistemi Çöpleri
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
