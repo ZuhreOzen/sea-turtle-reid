@@ -19,6 +19,14 @@ Proje, standart sınıflandırma (classification) problemlerinin ötesine geçer
 *   **Streamlit:** Web arayüzü ve UX tasarımı.
 *   **Scikit-Learn:** Metrik ölçümleri (Accuracy, Precision, Recall).
 
+## 📊 Veri Seti (Dataset)
+
+Bu projede, modelin eğitimi ve test edilmesi için WildlifeDatasets tarafından sağlanan ve Kaggle üzerinde açık kaynaklı olarak sunulan **SeaTurtleIDHeads** veri seti kullanılmıştır. 
+
+*   **Kaynak:** [Kaggle - SeaTurtleIDHeads Dataset](https://www.kaggle.com/datasets/wildlifedatasets/seaturtleidheads)
+*   **İçerik:** Veri seti, farklı açılardan ve aydınlatma koşullarından çekilmiş deniz kaplumbağası (baş/yüz bölgesi) fotoğraflarını içermektedir.
+*   **Entegrasyon:** Projeyi kendi bilgisayarınızda çalıştırmak için bu veri setini indirip, arşivden çıkan dosyaları proje ana dizininde `turtles-data(heads)/` adlı bir klasöre yerleştirmeniz gerekmektedir.
+
 ## 🚀 Kurulum ve Çalıştırma
 
 ### 1. Projeyi Klonlayın
